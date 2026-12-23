@@ -1,11 +1,12 @@
 # --- איסוף נתונים ממוקד ומאוזן לפי עשורים וז'אנרים עם Early Exit ---
 
+import os
 import random
 import re
 import lyricsgenius
 import pandas as pd
 
-token = "MM3rhwjFkBZVZU5k7fixqT4u_rCu9u7kPnLCEWZdKiEoxm0ggcRLFvIwbgg98cEL"
+token = os.environ["GENIUS_TOKEN"]  # set your own Genius API token, never commit it
 genius = lyricsgenius.Genius(token, timeout=20, skip_non_songs=True)
 
 # שינינו מ-rap ל-hip-hop כדי לתפוס את שנות ה-80 וה-90
