@@ -153,7 +153,7 @@ This table describes all 25 features available in the final enriched dataset, di
 | `featured_artists_count` | Metadata | Integer | The number of guest artists (features) on the track. |
 | `pageviews` | Popularity (Target) | Integer | Total pageviews for the song's lyrics on Genius. |
 | `pyongs_count` | Popularity (Target) | Integer | Upvotes ("Pyongs") from the Genius community. |
-| `lyrics` | Structure | String | The full, raw text of the song's lyrics. |
+| `lyrics` | Structure | String | The words of the song in alphabetical order. Full lyrics are not published here for copyright reasons; word counts are unchanged. |
 | `total_word_count` | Structure | Integer | Total words in the song, excluding punctuation and meta-tags. |
 | `count_chorus` | Structure | Integer | Number of times a chorus (or pre-chorus) section appears. |
 | `count_verse` | Structure | Integer | Number of verse sections in the song. |
@@ -180,9 +180,9 @@ This table describes all 25 features available in the final enriched dataset, di
 ## 📁 Repository Structure
 
 ```text
-├── Data/                   # Raw and processed datasets (including LLM wordlists & song lyrics)
+├── Data/                   # Raw and processed datasets (including LLM wordlists & alphabetized song words)
 ├── Figures/                # High-resolution plots, charts, and Jupyter Notebooks for visualizations
-├── Project/                # Final PDF report and presentation materials
+├── Project/                # Final PDF report and data notes
 ├── code/                   # Python scripts for data cleaning, preprocessing, and NLP calculations
 ├── requirements.txt        # Python package dependencies
 └── README.md               # Project documentation
@@ -200,3 +200,16 @@ Open your terminal / command prompt and run:
 ```bash
 git clone https://github.com/gevaweiss/data-science-project.git
 cd data-science-project
+```
+
+### 2. Install the Requirements
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Collect New Data (Optional)
+Running `code/data_importer_organizer.py` requires a personal [Genius API](https://genius.com/api-clients) token:
+```bash
+export GENIUS_TOKEN="your-token"
+python code/data_importer_organizer.py
+```
