@@ -18,6 +18,8 @@
 > **Did song lyrics actually become simpler or lower in quality over the last decades?**  
 > **The Short Answer:** Not overall. While repetitive structures exist in modern music, our data shows no statistical decline in lyrical complexity across decades. However, specific genres (like *Blues* and *Country*) actually show a significant increase in lexical richness over time.
 
+📽️ **[View the project presentation (PDF)](Project/final_presentation.pdf)** for a short visual overview.
+
 ---
 
 ## 📑 Table of Contents
@@ -182,7 +184,7 @@ This table describes all 25 features available in the final enriched dataset, di
 ```text
 ├── Data/                   # Raw and processed datasets (including LLM wordlists & alphabetized song words)
 ├── Figures/                # High-resolution plots, charts, and Jupyter Notebooks for visualizations
-├── Project/                # Final PDF report and data notes
+├── Project/                # Final presentation, PDF report and data notes
 ├── code/                   # Python scripts for data cleaning, preprocessing, and NLP calculations
 ├── requirements.txt        # Python package dependencies
 └── README.md               # Project documentation
